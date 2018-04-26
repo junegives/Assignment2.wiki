@@ -12,10 +12,8 @@
 > 2017202069 윤상호
 ## 실행화면
 ## stat()
--stat()함수 설명
-[stat()](http://downman.tistory.com/126)
--stat()함수 사용법
-[stat()](https://m.blog.naver.com/PostView.nhn?blogId=cosmo1492&logNo=120031086789&proxyReferer=http%3A%2F%2Fwww.google.co.kr%2Furl%3Fsa%3Dt%26rct%3Dj%26q%3D%26esrc%3Ds%26source%3Dweb%26cd%3D5%26ved%3D2ahUKEwiy6fa16dfaAhUS6bwKHQ3XAsQQFjAEegQIABBD%26url%3Dhttp%253A%252F%252Fm.blog.naver.com%252Fcosmo1492%252F120031086789%26usg%3DAOvVaw2WBXywXxxvR0e7j8aWTdid)
+[stat()함수 설명](http://downman.tistory.com/126)  
+[stat()함수 사용법](https://m.blog.naver.com/PostView.nhn?blogId=cosmo1492&logNo=120031086789&proxyReferer=http%3A%2F%2Fwww.google.co.kr%2Furl%3Fsa%3Dt%26rct%3Dj%26q%3D%26esrc%3Ds%26source%3Dweb%26cd%3D5%26ved%3D2ahUKEwiy6fa16dfaAhUS6bwKHQ3XAsQQFjAEegQIABBD%26url%3Dhttp%253A%252F%252Fm.blog.naver.com%252Fcosmo1492%252F120031086789%26usg%3DAOvVaw2WBXywXxxvR0e7j8aWTdid)
 ## localtime()
 ### time_t값을 활용할 수 있게 가공시켜주는 함수이다.
 > #include <time.h>  
