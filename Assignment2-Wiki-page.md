@@ -4,12 +4,15 @@
 > 파일의 블락 수(Blocks)  
 > 파일의 수정 날짜(월/일)  
 > 파일의 수정 시간(시/분)  
+
 ## 조원별 역할분담
 > 2017202012 노선영  
 > 2017202025 최주언  
 > 2017202053 장준혜  
 > 2017202069 윤상호
+
 ## main.c코드
+
 ## text1 과 text2  
 * text1  
 > I'm text1  
@@ -19,10 +22,24 @@
 > Hello everyone  
 > Nice weather  
 > bye.  
+* 바뀐 text2
+> My name is text2.  
+> Hello everyone  
+> Nice weather isnt't it?  
+> How about going to lunch together?  
+> Good? ok, let's go!  
+
 ## 실행화면
+* 처음 text1, text2 
+
+* text1, 바뀐 text2   
+
+
+
 ## stat()
-[stat()함수 설명](http://downman.tistory.com/126)  
-[stat()함수 사용법](https://m.blog.naver.com/PostView.nhn?blogId=cosmo1492&logNo=120031086789&proxyReferer=http%3A%2F%2Fwww.google.co.kr%2Furl%3Fsa%3Dt%26rct%3Dj%26q%3D%26esrc%3Ds%26source%3Dweb%26cd%3D5%26ved%3D2ahUKEwiy6fa16dfaAhUS6bwKHQ3XAsQQFjAEegQIABBD%26url%3Dhttp%253A%252F%252Fm.blog.naver.com%252Fcosmo1492%252F120031086789%26usg%3DAOvVaw2WBXywXxxvR0e7j8aWTdid)
+* [stat()함수 설명](http://downman.tistory.com/126)  
+* [stat()함수 사용법](https://m.blog.naver.com/PostView.nhn?blogId=cosmo1492&logNo=120031086789&proxyReferer=http%3A%2F%2Fwww.google.co.kr%2Furl%3Fsa%3Dt%26rct%3Dj%26q%3D%26esrc%3Ds%26source%3Dweb%26cd%3D5%26ved%3D2ahUKEwiy6fa16dfaAhUS6bwKHQ3XAsQQFjAEegQIABBD%26url%3Dhttp%253A%252F%252Fm.blog.naver.com%252Fcosmo1492%252F120031086789%26usg%3DAOvVaw2WBXywXxxvR0e7j8aWTdid)
+
 ## localtime()
 * time_t값을 활용할 수 있게 가공시켜주는 함수이다.
 > #include <time.h>  
