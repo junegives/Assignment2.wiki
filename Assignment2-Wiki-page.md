@@ -31,4 +31,5 @@
 > int tm_yday; / day in the year /  
 > int tm_isdst; / daylight saving time */  
 > };  
-> 이떄 month의 경우 0부터 시작합니다.(1월이 0월로 나타남)   
+이떄 month의 경우 0부터 시작합니다.(1월이 0월로 나타남)  
+* [#include <time.h>라이브러리 안에 들어있는 함수](https://ko.wikipedia.org/wiki/C_%EB%82%A0%EC%A7%9C%EC%99%80_%EC%8B%9C%EA%B0%84_%ED%95%A8%EC%88%98)
