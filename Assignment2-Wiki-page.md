@@ -1,4 +1,4 @@
-## 프로젝트 개요  
+프로젝트 개요  
 이번 Assignment2의 목적은 linux ubuntu상에서 두 개의 파일을 비교하는 프로그램을 구현하는 것으로, 파일의 정보와 파일의 시간을 받아와 비교하는 main.c 파일을 만드는 것이다. github를 이용하여 각자의 조원이 기능별로 함수 기능을 구현하고, milestone과 issue를 이용하여 개발을 진행한다. 파일에서 가져오는 정보는 4 가지가 있다.  
 > 파일의 크기(size)  
 > 파일의 블락 수(Blocks)  
@@ -12,6 +12,10 @@
 > 2017202069 윤상호
 ## 실행화면
 ## stat()
+-stat()함수 설명
+[stat()](http://downman.tistory.com/126)
+-stat()함수 사용법
+[stat()](https://m.blog.naver.com/PostView.nhn?blogId=cosmo1492&logNo=120031086789&proxyReferer=http%3A%2F%2Fwww.google.co.kr%2Furl%3Fsa%3Dt%26rct%3Dj%26q%3D%26esrc%3Ds%26source%3Dweb%26cd%3D5%26ved%3D2ahUKEwiy6fa16dfaAhUS6bwKHQ3XAsQQFjAEegQIABBD%26url%3Dhttp%253A%252F%252Fm.blog.naver.com%252Fcosmo1492%252F120031086789%26usg%3DAOvVaw2WBXywXxxvR0e7j8aWTdid)
 ## localtime()
 ### time_t값을 활용할 수 있게 가공시켜주는 함수이다.
 > #include <time.h>  
