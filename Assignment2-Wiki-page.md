@@ -30,7 +30,8 @@
 > Good? ok, let's go!  
 
 ## 실행화면
-* 처음 text1, text2 
+* 처음 text1, text2   
+![](https://user-images.githubusercontent.com/37688335/39304678-65a28d74-4995-11e8-89c0-126f80d3b255.png)
 
 * text1, 바뀐 text2   
 
