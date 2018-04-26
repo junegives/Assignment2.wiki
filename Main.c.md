@@ -199,7 +199,7 @@ void timecmp(void)
 
 {	
 
-  printf("time: ");
+	printf("time: ");
 
 	if (time1.tm_hour > time2.tm_hour)
 
