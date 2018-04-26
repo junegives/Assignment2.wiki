@@ -31,12 +31,12 @@
 
 ## 2.1. main.c  
 
-### 2.1.1 stat()  
+### 2.1.1. stat()  
 
 * [stat()함수 설명](http://downman.tistory.com/126)  
 * [stat()함수 사용법](https://m.blog.naver.com/PostView.nhn?blogId=cosmo1492&logNo=120031086789&proxyReferer=http%3A%2F%2Fwww.google.co.kr%2Furl%3Fsa%3Dt%26rct%3Dj%26q%3D%26esrc%3Ds%26source%3Dweb%26cd%3D5%26ved%3D2ahUKEwiy6fa16dfaAhUS6bwKHQ3XAsQQFjAEegQIABBD%26url%3Dhttp%253A%252F%252Fm.blog.naver.com%252Fcosmo1492%252F120031086789%26usg%3DAOvVaw2WBXywXxxvR0e7j8aWTdid)  
 
-### 2.1.2 localtime()  
+### 2.1.2. localtime()  
 
 * time_t값을 활용할 수 있게 가공시켜주는 함수이다.
 > #include <time.h>  
@@ -55,7 +55,15 @@
 > int tm_isdst; / daylight saving time */  
 > };  
 이떄 month의 경우 0부터 시작합니다.(1월이 0월로 나타남)  
-* [#include <time.h>라이브러리 안에 들어있는 함수](https://ko.wikipedia.org/wiki/C_%EB%82%A0%EC%A7%9C%EC%99%80_%EC%8B%9C%EA%B0%84_%ED%95%A8%EC%88%98) 
+* [#include <time.h>라이브러리 안에 들어있는 함수](https://ko.wikipedia.org/wiki/C_%EB%82%A0%EC%A7%9C%EC%99%80_%EC%8B%9C%EA%B0%84_%ED%95%A8%EC%88%98)  
+
+### 2.1.3. filestat()  
+* 파일의 정보를 가져오는 함수  
+* text1, text2 파일을 불러와 stat1, stat2에 정보를 저장합니다.  
+
+### 2.1.4. filetime()  
+* 파일의 시간 정보를 가져오는 함수  
+* localtime() 함수를 활용하여 stat1, stat2의 시간 정보를 time1, time2에 저장합니다.  
 
 ## 2.2. text1 과 text2    
 * text1  
