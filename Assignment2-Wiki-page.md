@@ -1,5 +1,5 @@
 # Welcome to oh조 wiki page!  
-# 1 프로젝트 개요  
+# 1. 프로젝트 개요  
 ## 1.1 프로젝트 개요  
 이번 Assignment2의 목적은 linux ubuntu상에서 두 개의 파일을 비교하는 프로그램을 구현하는 것으로, 파일의 정보와 파일의 시간을 받아와 비교하는 main.c 파일을 만드는 것이다. github를 이용하여 각자의 조원이 기능별로 함수 기능을 구현하고, milestone과 issue를 이용하여 개발을 진행한다. 파일에서 가져오는 정보는 4 가지가 있다.  
 > 파일의 크기(size)  
@@ -13,7 +13,7 @@
 > 2017202053 장준혜  
 > 2017202069 윤상호
 
-# 2 코드 소개  
+# 2. 코드 소개  
 
 ## 2.1 main.c  
 
@@ -57,7 +57,7 @@
 이떄 month의 경우 0부터 시작합니다.(1월이 0월로 나타남)  
 * [#include <time.h>라이브러리 안에 들어있는 함수](https://ko.wikipedia.org/wiki/C_%EB%82%A0%EC%A7%9C%EC%99%80_%EC%8B%9C%EA%B0%84_%ED%95%A8%EC%88%98)  
 
-## 2.5 실행화면  
+# 3. 실행화면  
 * 처음 text1, text2   
 ![](https://user-images.githubusercontent.com/37688335/39304678-65a28d74-4995-11e8-89c0-126f80d3b255.png)
 
