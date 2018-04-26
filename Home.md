@@ -76,8 +76,8 @@
 
 # 3. 실행화면  
 * 처음 text1, text2   
-![](https://user-images.githubusercontent.com/37688335/39304678-65a28d74-4995-11e8-89c0-126f80d3b255.png)
+![](https://user-images.githubusercontent.com/37291010/39332844-3ae788de-4998-11e8-8d16-f18a5b1ad3f0.png)
 
 * text1, 바뀐 text2   
-![](https://user-images.githubusercontent.com/37688335/39304732-a0c6bc18-4995-11e8-97cd-0c639672e995.png)
+![](https://user-images.githubusercontent.com/37291010/39332911-7e0dd118-4998-11e8-91d5-921b9f12069a.png)
 
