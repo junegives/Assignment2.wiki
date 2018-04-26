@@ -65,19 +65,17 @@
 * text2  
 > My name is text2.  
 > Hello everyone  
-> Nice weather  
-> bye.  
-* 바뀐 text2
-> My name is text2.  
-> Hello everyone  
-> Nice weather isnt't it?  
-> How about going to lunch together?  
-> Good? ok, let's go!  
+> Nice weather isn't?
+> How about going to lunch together?
+> Good? Ok, let's go!
+* 바뀐 text1
+> I'm text1  
+> Hi how are you???   
 
 # 3. 실행화면  
 * 처음 text1, text2   
 ![](https://user-images.githubusercontent.com/37291010/39332844-3ae788de-4998-11e8-8d16-f18a5b1ad3f0.png)
 
-* text1, 바뀐 text2   
+* 바뀐 text1, text2   
 ![](https://user-images.githubusercontent.com/37291010/39332911-7e0dd118-4998-11e8-91d5-921b9f12069a.png)
 
