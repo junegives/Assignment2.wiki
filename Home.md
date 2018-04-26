@@ -65,9 +65,9 @@
 * text2  
 > My name is text2.  
 > Hello everyone  
-> Nice weather isn't?
-> How about going to lunch together?
-> Good? Ok, let's go!
+> Nice weather isn't?  
+> How about going to lunch together?  
+> Good? Ok, let's go!  
 * 바뀐 text1
 > I'm text1  
 > Hi how are you???   
