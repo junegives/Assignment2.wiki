@@ -31,6 +31,7 @@
 
 ## 2.1. main.c  
 
+*[Main.c] 함수 내부(https://github.com/jjhttoz/Assignment2/wiki/Main.c)  
 ### 2.1.1. stat()  
 
 * [stat()함수 설명](http://downman.tistory.com/126)  
