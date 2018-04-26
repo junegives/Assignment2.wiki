@@ -10,6 +10,15 @@
 > 2017202053 장준혜  
 > 2017202069 윤상호
 ## main.c코드
+## text1 과 text2  
+* text1  
+> I'm text1  
+> Hi how are you?  
+* text2  
+> My name is text2.  
+> Hello everyone  
+> Nice weather  
+> bye.  
 ## 실행화면
 ## stat()
 [stat()함수 설명](http://downman.tistory.com/126)  
